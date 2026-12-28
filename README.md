@@ -28,7 +28,7 @@ For me, coding is more than problem-solving, it’s about **building tools that 
 <img src="https://img.shields.io/badge/Portfolio-12366B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 
-<a href="https://github.com/tanwar-harsh/tanwar-harsh/blob/master/Harsh_Tanwar_Resume.pdf">
+<a href="https://portfolio.harshtanwar.in/harsh-tanwar-resume.pdf">
 <img src="https://img.shields.io/badge/Resume-2EA44F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/>
 </a>
 

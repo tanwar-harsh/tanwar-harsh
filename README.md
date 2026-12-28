@@ -3,24 +3,24 @@
 
 ### Hi 👋, I'm Harsh Tanwar
 
-🚀 **Software Engineer | Delhi** 
+🚀 **Senior Software Engineer | AI, Full-Stack and Cloud | Delhi**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=A020F0&center=false&vCenter=true&width=650&lines=Full+Stack+Engineer+%7C+Cloud+Explorer.;Building+scalable+web+applications.;Automating+workflows+with+modern+tech.;Engineering+the+future+one+commit+at+a+time.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=A020F0&center=false&vCenter=true&width=650&lines=AI+agents%2C+RAG+and+MCP.;Full-stack+with+TypeScript+and+Python.;Cloud+on+Azure+and+AWS.;From+system+design+to+production.)](https://git.io/typing-svg)
 
 ## 👽 About Me
 
-I’m a **Full Stack Engineer** who enjoys building scalable web applications and experimenting with modern technologies.  
+I'm a **Senior Software Engineer** with 4+ years of experience building AI-powered automation, LLM features and cloud-native platforms.
 
-My curiosity recently pulled me into the exciting world of **AI & Machine Learning**, where I'm exploring how intelligent systems can enhance real-world applications.
+🤖 **AI:** agents, RAG, MCP, LangGraph, vector search  
+🧩 **Full-stack:** TypeScript, Node.js, React, Next.js, Python  
+☁️ **Cloud:** Azure, AWS, Docker, CI/CD  
+🏗️ **Architecture:** system design, Clean Architecture, CQRS  
 
-I love:
+Recent work:
 
-⚡ Designing scalable systems  
-☁️ Experimenting with cloud infrastructure  
-🤖 Integrating AI into web applications  
-🚀 Turning ideas into production-ready software  
-
-For me, coding is more than problem-solving, it’s about **building tools that make life easier, smarter, and sometimes a bit more fun.**
+- A self-healing system that recovers Playwright bots when a website's UI changes
+- Duplicate detection that matches on meaning, using embeddings and pgvector
+- An enterprise workflow platform, from system design through to delivery
 
 <p align="center">
 
@@ -51,12 +51,9 @@ For me, coding is more than problem-solving, it’s about **building tools that 
 <details>
 <summary>📚 What I'm currently learning</summary>
 
-- 🧠 AI & Machine Learning  
-- 🤖 Deep learning & NLP  
-- ⚡ System design & scalable architectures  
-- 🌐 Advanced SSR & web performance  
-
-Goal: Build **intelligent web systems**.
+- 🤖 Multi-agent systems and orchestration  
+- 📏 Evals for LLM applications  
+- ⚡ System design at scale  
 
 </details>
 
@@ -74,8 +71,24 @@ Most of my **best project ideas come during downtime**.
 
 </p>
 
-<h2 align="left"></h2>
+## 🛠️ Projects
 
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Luff](https://luff-everyday.harshtanwar.in) | Typing practice and smart to-dos in one web app | Next.js, React, TypeScript |
+| [Luff-Flow](https://github.com/tanwar-harsh/C1-Luff-Flow) | Support ticket management system | Next.js, Express.js, Prisma, PostgreSQL |
+| [Crew Monitor](https://github.com/tanwar-harsh/luff-crew-monitor) | Live view of AI subagents: steps, context, cost and time | TypeScript, MCP |
+| [create-luff-app](https://www.npmjs.com/package/create-luff-app) | CLI that sets up a microservices starter project | TypeScript |
+
+## 🏅 Certifications
+
+- [Claude Certified Architect, Foundations](https://www.credly.com/badges/a4175fe1-8708-42b9-aaa2-dc81aef0bcdb) (Anthropic, 2026)
+- [Claude Certified Developer, Foundations](https://www.credly.com/badges/9af018b8-1512-4dba-8907-1572011fab67) (Anthropic, 2026)
+- [Agentic AI with LangChain and LangGraph](https://www.coursera.org/account/accomplishments/verify/IDNP9UL05QTJ) (IBM, 2026)
+- [Building RAG and MCP Servers](https://coursera.org/share/384dcd6e55ab2bbf4f1aa5b69d9f49b0) (Edureka, 2026)
+- [AWS Partner: Accreditation (Technical)](https://drive.google.com/file/d/1kqt7dw0qTwzxcz9qRH-yyWFb_AU1yzYE/view) (Amazon Web Services, 2022)
+
+## 💻 Tech stack
 
 <img align="right" height="200" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjNtdXczb3d1dm1iY29jeDg1bDB6cXJtczQ5bHMzYjAzcWpnMmhyNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QSz4qjPPIkt2TWDd8N/giphy.gif"  />
 
@@ -83,7 +96,7 @@ Most of my **best project ideas come during downtime**.
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,angular,nodejs,express,html,css,tailwind,mongodb,postgres,redis,graphql,prisma,docker,kubernetes,aws,gcp,firebase,nginx,linux,git,github,vscode,postman,figma,python,cpp,vercel&perline=10" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,angular,nodejs,express,nestjs,html,css,tailwind,mongodb,postgres,redis,graphql,prisma,docker,kubernetes,azure,aws,gcp,firebase,nginx,linux,git,github,vscode,postman,figma,python,cpp,vercel&perline=8" />
 
 </p>
 

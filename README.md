@@ -32,7 +32,7 @@ For me, coding is more than problem-solving, it’s about **building tools that 
 <img src="https://img.shields.io/badge/Resume-2EA44F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/>
 </a>
 
-<a href="https://www.linkedin.com/in/harsh-tanwar-22761017b/">
+<a href="https://www.linkedin.com/in/harsh-tanwar-ai/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 

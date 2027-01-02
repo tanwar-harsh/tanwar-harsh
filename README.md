@@ -24,11 +24,11 @@ Recent work:
 
 <p align="center">
 
-<a href="https://portfolio.harshtanwar.in">
+<a href="https://harshtanwar.in">
 <img src="https://img.shields.io/badge/Portfolio-12366B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 
-<a href="https://portfolio.harshtanwar.in/harsh-tanwar-resume.pdf">
+<a href="https://harshtanwar.in/harsh-tanwar-resume.pdf">
 <img src="https://img.shields.io/badge/Resume-2EA44F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/>
 </a>
 
